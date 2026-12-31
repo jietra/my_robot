@@ -1,0 +1,11 @@
+{'model': 'point', 'metric': 'mean_reward', 'mean': 0.3689515574354839, 'sem': 0.008730205830034145}
+{'model': 'point', 'metric': 'unsafe_action_rate', 'mean': 0.575, 'sem': 0.04665537630253382}
+{'model': 'gaussian', 'metric': 'mean_reward', 'mean': 0.31616473551850793, 'sem': 0.008035569178408383}
+{'model': 'gaussian', 'metric': 'unsafe_action_rate', 'mean': 0.058333333333333334, 'sem': 0.019635080811329315}
+{'model': 'gaussian', 'metric': 'nll', 'mean': 0.29850762170436135, 'sem': 0.004130211364138152}
+{'model': 'mixture_k2', 'metric': 'mean_reward', 'mean': 0.3061288935951753, 'sem': 0.0068342928595664576}
+{'model': 'mixture_k2', 'metric': 'unsafe_action_rate', 'mean': 0.0, 'sem': 0.0}
+{'model': 'mixture_k2', 'metric': 'nll', 'mean': -0.29941093560124865, 'sem': 0.0028821464976449417}
+{'model': 'mixture_k3', 'metric': 'mean_reward', 'mean': 0.3061288935951753, 'sem': 0.0068342928595664576}
+{'model': 'mixture_k3', 'metric': 'unsafe_action_rate', 'mean': 0.0, 'sem': 0.0}
+{'model': 'mixture_k3', 'metric': 'nll', 'mean': -0.29625253607717233, 'sem': 0.002876160070907216}

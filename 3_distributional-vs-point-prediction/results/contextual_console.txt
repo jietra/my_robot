@@ -1,0 +1,8 @@
+{'separation': 0.0, 'model': 'gaussian', 'metric': 'nll', 'mean': -0.24533506233553443, 'sem': 0.005765709504159243}
+{'separation': 0.0, 'model': 'mixture', 'metric': 'nll', 'mean': -0.2410161939700565, 'sem': 0.005948400730460423}
+{'separation': 0.25, 'model': 'gaussian', 'metric': 'nll', 'mean': 0.29203106918669564, 'sem': 0.0035929652569337382}
+{'separation': 0.25, 'model': 'mixture', 'metric': 'nll', 'mean': 0.22357584749644896, 'sem': 0.004531468957605519}
+{'separation': 0.55, 'model': 'gaussian', 'metric': 'nll', 'mean': 0.8937989083260488, 'sem': 0.0019676096492259702}
+{'separation': 0.55, 'model': 'mixture', 'metric': 'nll', 'mean': 0.4305968155505801, 'sem': 0.005106120809089338}
+{'separation': 0.9, 'model': 'gaussian', 'metric': 'nll', 'mean': 1.3445880255759746, 'sem': 0.0012784363502021633}
+{'separation': 0.9, 'model': 'mixture', 'metric': 'nll', 'mean': 0.4534089482975527, 'sem': 0.005666119213914991}

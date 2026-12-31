@@ -1,0 +1,12 @@
+{'model': 'point_mlp', 'separation': 0.0, 'metric': 'mse', 'mean': 0.04421421200760096, 'sem': 0.0006063794317250773}
+{'model': 'point_mlp', 'separation': 0.25, 'metric': 'mse', 'mean': 0.10532502431451772, 'sem': 0.0009064326955680919}
+{'model': 'point_mlp', 'separation': 0.55, 'metric': 'mse', 'mean': 0.3441485591576365, 'sem': 0.0015269304870761387}
+{'model': 'point_mlp', 'separation': 0.9, 'metric': 'mse', 'mean': 0.8509517186321444, 'sem': 0.002310069036612313}
+{'model': 'neural_mdn', 'separation': 0.0, 'metric': 'mse', 'mean': 0.04422354430469766, 'sem': 0.0006004862561634374}
+{'model': 'neural_mdn', 'separation': 0.0, 'metric': 'nll', 'mean': -0.2413142253222806, 'sem': 0.006193860090478312}
+{'model': 'neural_mdn', 'separation': 0.25, 'metric': 'mse', 'mean': 0.10526787304895668, 'sem': 0.0009092254739546543}
+{'model': 'neural_mdn', 'separation': 0.25, 'metric': 'nll', 'mean': 0.23483426290415865, 'sem': 0.009268933738393513}
+{'model': 'neural_mdn', 'separation': 0.55, 'metric': 'mse', 'mean': 0.3442388432012327, 'sem': 0.0015253342612790645}
+{'model': 'neural_mdn', 'separation': 0.55, 'metric': 'nll', 'mean': 0.4291021773410187, 'sem': 0.005904922393041665}
+{'model': 'neural_mdn', 'separation': 0.9, 'metric': 'mse', 'mean': 0.8508019969300298, 'sem': 0.0023773190908871486}
+{'model': 'neural_mdn', 'separation': 0.9, 'metric': 'nll', 'mean': 0.46210119873740757, 'sem': 0.008973410377530118}
